@@ -1,0 +1,51 @@
+
+[
+    {
+        "nombre": "Hospital General de México",
+        "estado": "Ciudad de México",
+        "lat": 19.4138,
+        "lng": -99.1531
+    },
+    {
+        "nombre": "Hospital Juárez de México",
+        "estado": "Ciudad de México",
+        "lat": 19.4452,
+        "lng": -99.1452
+    },
+    {
+        "nombre": "Hospital Civil de Guadalajara",
+        "estado": "Jalisco",
+        "lat": 20.6767,
+        "lng": -103.3475
+    },
+    {
+        "nombre": "Hospital General de León",
+        "estado": "Guanajuato",
+        "lat": 21.1221,
+        "lng": -101.6824
+    },
+    {
+        "nombre": "Hospital General de Puebla",
+        "estado": "Puebla",
+        "lat": 19.0437,
+        "lng": -98.1982
+    },
+    {
+        "nombre": "Hospital General de Tijuana",
+        "estado": "Baja California",
+        "lat": 32.5149,
+        "lng": -117.0382
+    },
+    {
+        "nombre": "Hospital General de Monterrey",
+        "estado": "Nuevo León",
+        "lat": 25.6866,
+        "lng": -100.3161
+    },
+    {
+        "nombre": "Hospital General de Oaxaca",
+        "estado": "Oaxaca",
+        "lat": 17.0732,
+        "lng": -96.7266
+    }
+]

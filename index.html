@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mapa Interactivo de Pobreza en México</title>
+
+    <link rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <link rel="stylesheet"
+    href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+
+    <link rel="stylesheet"
+    href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Mapa Interactivo de México</h1>
+    <p>Visualización de pobreza por entidad federativa</p>
+</header>
+
+<main>
+
+    <section class="controls">
+
+        <label>Indicador:
+            <select id="indicator">
+                <option value="pobreza">Pobreza multidimensional (%)</option>
+            </select>
+        </label>
+
+        <label>Año:
+            <select id="year">
+                <option value="2016">2016</option>
+                <option value="2018">2018</option>
+                <option value="2020">2020</option>
+                <option value="2022" selected>2022</option>
+            </select>
+        </label>
+
+        <label>
+            <input type="checkbox" id="hospitals">
+            Mostrar hospitales
+        </label>
+
+    </section>
+
+    <section class="content">
+
+        <div id="map"></div>
+
+            <div id="legend">
+    <h3>Nivel de pobreza (%)</h3>
+
+    <div><span style="background:#FEB24C"></span> Menos de 20%</div>
+    <div><span style="background:#FD8D3C"></span> 20% - 29%</div>
+    <div><span style="background:#FC4E2A"></span> 30% - 39%</div>
+    <div><span style="background:#E31A1C"></span> 40% - 49%</div>
+    <div><span style="background:#BD0026"></span> 50% - 59%</div>
+    <div><span style="background:#800026"></span> 60% o más</div>
+</div>
+
+        <aside class="panel" id="detail">
+            <h2>Información del estado</h2>
+            <p>Selecciona un estado en el mapa para consultar sus datos.</p>
+        </aside>
+
+    </section>
+
+    <section class="legend">
+        <h3>Leyenda: porcentaje de pobreza</h3>
+
+        <div class="colors">
+            <span style="background:#fff5eb"></span>
+            <span style="background:#fee6ce"></span>
+            <span style="background:#fdd0a2"></span>
+            <span style="background:#fdae6b"></span>
+            <span style="background:#fd8d3c"></span>
+            <span style="background:#e6550d"></span>
+            <span style="background:#a63603"></span>
+        </div>
+
+        <p>Menor porcentaje ← → Mayor porcentaje</p>
+    </section>
+
+    <section class="panel">
+        <h2>Acerca del proyecto</h2>
+        <p>
+            Este mapa representa los porcentajes de población
+            en situación de pobreza por entidad federativa.
+            Permite comparar los años 2016, 2018, 2020 y 2022.
+        </p>
+        <p>Fuente estadística: CONEVAL.</p>
+    </section>
+
+</main>
+
+<footer>
+    <p>Proyecto académico | Mapa Interactivo de México</p>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+
+<script src="js/mapa.js"></script>
+
+</body>
+</html>
